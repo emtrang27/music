@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lyrics Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         BACKGROUND VŨ TRỤ
+    ====================================== -->
+
+    <div class="background">
+
+        <div class="stars"></div>
+        <div class="stars stars-2"></div>
+        <div class="stars stars-3"></div>
+
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+        <div class="nebula nebula-3"></div>
+
+    </div>
+
+
+    <!-- =====================================
+         PLAYER
+    ====================================== -->
+
+    <main class="player">
+
+
+        <!-- =================================
+             TÊN BÀI HÁT + TÁC GIẢ
+        ================================== -->
+
+        <div class="song-info">
+
+            <div class="song-title">
+                Người Đáng Thương Là Anh
+            </div>
+
+            <div class="artist">
+                Only C
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             LYRICS
+        ================================== -->
+
+        <div class="lyrics-container">
+
+            <div
+                id="currentLine"
+                class="current-line">
+
+                ♪ Nhấn Play để bắt đầu ♪
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             AUDIO
+        ================================== -->
+
+        <audio
+            id="audio"
+            preload="auto">
+
+            <source
+                src="music/song.mp3"
+                type="audio/mpeg">
+
+            Trình duyệt của bạn không hỗ trợ audio.
+
+        </audio>
+
+
+        <!-- =================================
+             THANH ĐIỀU KHIỂN
+        ================================== -->
+
+        <div class="controls">
+
+
+            <!-- PLAY -->
+
+            <button
+                id="playButton"
+                class="play-button"
+                type="button">
+
+                ▶
+
+            </button>
+
+
+            <!-- PROGRESS -->
+
+            <div
+                id="progressContainer"
+                class="progress-container">
+
+                <div
+                    id="progressBar"
+                    class="progress-bar">
+                </div>
+
+            </div>
+
+
+            <!-- TIME -->
+
+            <div
+                id="time"
+                class="time">
+
+                0:00
+
+            </div>
+
+
+            <!-- FULLSCREEN -->
+
+            <button
+                id="fullscreenButton"
+                class="fullscreen-button"
+                type="button">
+
+                ⛶
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================
+         THƯƠNG HIỆU
+    ====================================== -->
+
+    <div class="brand">
+        emtrang.27
+    </div>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
